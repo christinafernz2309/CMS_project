@@ -1,7 +1,7 @@
 <?php
 require 'db.php';
 
-$id = intval($_POST['id'] ?? 0);
+$id = intval($_POST['id']);
 
 if (!$id) {
     header('Location: admin.php?error=Invalid+ID');

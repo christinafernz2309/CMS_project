@@ -6,10 +6,10 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     exit;
 }
 
-$name             = trim($_POST['name'] ?? '');
-$email            = trim($_POST['email'] ?? '');
-$service          = trim($_POST['service'] ?? '');
-$appointment_time = trim($_POST['appointment_time'] ?? '');
+$name = trim($_POST['name']);
+$email= trim($_POST['email']);
+$service = trim($_POST['service']);
+$appointment_time = trim($_POST['appointment_time']);
 
 // Server-side validation
 if (!$name || !$email || !$service || !$appointment_time) {
